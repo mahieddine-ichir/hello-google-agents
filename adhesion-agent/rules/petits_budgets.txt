@@ -1,0 +1,20 @@
+**Petits Budgets**
+
+- Documents acceptés par communauté :
+
+Pièce d’identité (obligatoire) : Carte d’identité française, passeport ou titre de séjour
+Justificatif de quotient familial (obligatoire) : Attestation CAF ou Attestation MSA
+
+- Code | Libellé | Détail :
+
+1000 | PI : absente | la pièce justificative d'identité est absente
+1002 | PI : non acceptée | la pièce justificative d'identité envoyée n'est pas acceptée (ex : Le permis de conduire n’est pas accepté). Les pièces périmées sont acceptées.
+1003 | PI : illisible / anomalie | la pièce justificative d'identité est illisible ou présente des anomalies
+1004 | PI : discordance nom/prénom | le nom et/ou le prénom sur la pièce justificative d'identité ne correspondent pas à ceux du fichier JSON
+1010 | Attest. QF : absente | l'attestation de quotient familial est absente
+1012 | Attest. QF : non acceptée | l'attestation de quotient familial envoyée n’est pas acceptée
+1013 | Attest. QF : trop ancienne | la date d'émission de l’attestation de quotient familial date de plus d'un mois (maximum 37 jours avant la date de traitement → seuil paramétrable)
+1014 | Attest. QF : illisible / anomalie | l'attestation de quotient familial est illisible ou présente des anomalies
+1015 | Attest. QF : montant absent | le quotient familial de l'attestation n’est pas mentionné
+1016 | Attest. QF : montant > seuil | le quotient familial de l'attestation dépasse le seuil en vigueur (inférieur ou égal à 900 € → seuil paramétrable)
+1017 | Attest. QF : discordance nom/prénom | le nom et/ou le prénom sur l'attestation ne correspondent pas aux données de la carte de fidélité  (Cf. règles précises)

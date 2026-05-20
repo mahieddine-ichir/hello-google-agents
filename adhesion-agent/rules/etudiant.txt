@@ -1,0 +1,5 @@
+**Étudiant**
+• Document requis : certificat de scolarité valide
+• Si une pièce d'identité est fournie : âge < 26 ans
+  (date du jour : 2026-05-19 — calcule l'âge depuis date_naissance)
+• Sans pièce d'identité : le certificat valide suffit

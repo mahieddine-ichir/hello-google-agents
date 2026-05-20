@@ -1,0 +1,7 @@
+**Jeunes parents**
+• Documents requis : CAF valide + pièce d'identité valide (CNI ou passeport)
+• Condition 1 : âge du demandeur ≤ 30 ans (date du jour : 2026-05-19)
+• Condition 2 : CAF avec au moins une prestation liée à un jeune enfant parmi :
+  "Prestation d'accueil du jeune enfant", "Allocation de base",
+  "Prime à la naissance", "Complément de libre choix du mode de garde",
+  "Complément familial"

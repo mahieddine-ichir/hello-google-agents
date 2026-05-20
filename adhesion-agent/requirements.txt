@@ -1,0 +1,2 @@
+google-cloud-aiplatform[reasoningengine,langchain]>=1.77.0
+google-adk>=1.0.0

@@ -1,0 +1,33 @@
+**Familles Nombreuses**
+
+Condition globale :
+
+    Avoir au moins 3 enfants dont un mineur (et tous les enfants doivent être nés (0 ≤ Date du jour - Date de naissance))
+
+    suppression des doublons d’enfants (même nom, prénom, date de naissance)
+
+Possibilité 1  :
+
+    Carte Familles Nombreuses UNAF
+
+        Avoir un nom, un prénom et une date de naissance identiques à ceux du fichier JSON (cf. règles précises ci dessous)
+
+        Présenter une copie du recto de la carte physique (le format numérique n’est pas accepté)
+
+Possibilité 2 :
+
+    Livret de famille ou l'acte/extrait de naissance
+
+        Avec mention de l’enfant sur une page dédiée
+
+        Correspondance du nom de l’enfant avec le nom du porteur de carte
+
+        Si différence de nom : une attestation d’hébergement est obligatoire (cf. possibilité complémentaire)
+
+Possibilité complémentaire (un justificatif par enfant si le nom de l’enfant diffère de celui du porteur de carte) :
+
+    Attestation d’hébergement
+
+        Mention explicite que le porteur atteste héberger l’enfant
+
+        Informations complètes (absence de mentions incomplètes)
